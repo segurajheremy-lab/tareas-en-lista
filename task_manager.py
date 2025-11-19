@@ -46,7 +46,7 @@ if __name__ == "__main__":
         print("3. completar tarea")
         print("4. eliminar tarea")
         print("5. salir")
-        option = input("Seleccione opcion: ")
+        option = input("seleccione opcion: ")
         if option == "1":
             desc = input("descripcion de la tarea: ")
             add_task(desc)
